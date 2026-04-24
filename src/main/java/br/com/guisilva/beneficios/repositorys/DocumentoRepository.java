@@ -8,5 +8,7 @@ import java.util.List;
 public interface DocumentoRepository extends JpaRepository<Documento, Long> {
 
 
-    public List<Documento> finById(Long id);
+        List<Documento> findByBeneficiarioId(Long beneficiarioId);
+
+        void deleteByBeneficiarioId(Long beneficiarioId);
 }
