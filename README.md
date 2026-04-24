@@ -1,4 +1,4 @@
-# API de Cadastro de Beneficiarios
+# Desafio API - Cadastro de Beneficiarios
 
 API REST para gerenciamento de beneficiarios e seus documentos, um desafio do blog do Professor Matheus Leandro.
 
